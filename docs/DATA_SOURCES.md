@@ -120,7 +120,7 @@ The lightweight reproduction workflow requires:
 
 ### Notebook 07
 
-- data/processed/M1_M2_Validation_WithScores.csv
+- data/processed/Maggia_Validation_Public.csv
 - data/processed/Heremence_Reproducibility_Samples.csv
 - models/M1_Geomorphological.joblib
 - models/M2_Climate.joblib
@@ -186,6 +186,11 @@ Free use with mandatory source attribution,
 subject to cantonal terms.
 
 https://www4.ti.ch/dt/sg/sai/ugeo/temi/geoportale-ticino/geoportale/condizioni-utilizzo
+
+Dataset: Extended natural hazard event cadastre
+(Naturereigniskataster umfassend), freely accessible.
+
+https://geodienste.ch/services/naturereigniskataster_umfassend
 
 #### Valais
 Source: Canton du Valais
