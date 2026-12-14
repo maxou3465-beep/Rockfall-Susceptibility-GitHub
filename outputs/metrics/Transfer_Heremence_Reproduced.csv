@@ -1,0 +1,3 @@
+Model,Sample_pixels,Matching_percent,Mean_abs_difference,Max_abs_difference
+M1_Geomorphological,10000,100.0,6.326946247178561e-09,5.646756962018884e-08
+M2_Climate,10000,100.0,4.150594457245482e-09,5.3594629401132465e-08

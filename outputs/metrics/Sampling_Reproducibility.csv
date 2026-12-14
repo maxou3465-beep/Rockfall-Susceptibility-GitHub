@@ -1,0 +1,7 @@
+File,Same_grid,Compared_pixels,Different_pixels,Identical,Status,Original_rows,Reproduced_rows,Same_shape,Same_columns
+Bellinzona_ReleaseCandidates_Bedrock_NoSlope.tif,True,95000000.0,0.0,True,OK,,,,
+Bellinzona_ReleaseCandidates_UpperBedrock.tif,True,95000000.0,0.0,True,OK,,,,
+RF7_TrainingPoints_UpperBedrock.csv,,,,True,OK,10000.0,10000.0,True,True
+RF7_Training_WithPredictors.csv,,,,True,OK,9019.0,9019.0,True,True
+RF7_Balanced_PositivePoints.csv,,,,True,OK,2529.0,2529.0,True,True
+RF7_Balanced_Training.csv,,,,True,OK,4876.0,4876.0,True,True

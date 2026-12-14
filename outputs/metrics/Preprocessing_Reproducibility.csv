@@ -1,0 +1,8 @@
+Raster,Same_grid,Valid_pixels,Mask_difference,Matching_percent,Mean_abs_difference,Max_abs_difference
+Bellinzona_Roughness_PlaneRMSE_26m_DEM2m.tif,True,52242144,0,100.0,0.0,0.0
+Bellinzona_TPI_1000m_DEM10m.tif,True,1750809,0,100.0,0.0,0.0
+Bellinzona_SAD_Slope_10m.tif,True,2091427,0,100.0,0.0,0.0
+Bellinzona_SAD_Empirical_10m.tif,True,773755,0,100.0,0.0,0.0
+Bellinzona_Distance_to_Talus_10m.tif,True,1630408,0,100.0,0.0,0.0
+Bellinzona_Distance_to_Deposits_10m.tif,True,1630408,0,100.0,0.0,0.0
+Bellinzona_Steep_fraction_50m_10m.tif,True,2066147,0,100.0,0.0,0.0

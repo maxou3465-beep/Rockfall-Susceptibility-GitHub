@@ -1,0 +1,6 @@
+Fold,Train_before_buffer,Train_after_buffer,Test,Excluded,Min_distance_m,Identical_train,Identical_test
+1,3602,1181,847,2421,1500.573223804823,True,True
+2,3563,2126,886,1437,1500.1786560273413,True,True
+3,3506,869,939,2637,1501.3647125199127,True,True
+4,3516,1524,933,1992,1500.6451945746537,True,True
+5,3580,1693,844,1887,1500.0933304298103,True,True

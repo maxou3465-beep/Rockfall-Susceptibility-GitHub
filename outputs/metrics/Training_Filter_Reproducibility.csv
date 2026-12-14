@@ -1,0 +1,4 @@
+Stage,Total,Positive,Negative
+Initial sample,4876,2438,2438
+Topographic filtering,4833,2438,2395
+Geological filtering,4449,2418,2031

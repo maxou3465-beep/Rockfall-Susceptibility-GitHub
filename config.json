@@ -1,0 +1,25 @@
+{
+    "crs": "EPSG:2056",
+    "random_seed": 42,
+    "dem_resolution_m": 2,
+    "secondary_resolution_m": 10,
+    "roughness_window_m": 26,
+    "tpi_radius_m": 1000,
+    "steep_fraction_radius_m": 50,
+    "steep_fraction_threshold_deg": 45,
+    "freeze_thaw_start_year": 2016,
+    "freeze_thaw_end_year": 2025,
+    "study_areas": [
+        "Bellinzona",
+        "Maggia",
+        "Heremence"
+    ],
+    "paths": {
+        "raw_data": "data/raw",
+        "processed_data": "data/processed",
+        "models": "models",
+        "maps": "outputs/maps",
+        "figures": "outputs/figures",
+        "metrics": "outputs/metrics"
+    }
+}

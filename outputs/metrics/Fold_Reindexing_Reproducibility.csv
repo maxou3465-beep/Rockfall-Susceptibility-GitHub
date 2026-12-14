@@ -1,0 +1,6 @@
+Fold,Train,Test,Identical_train,Identical_test
+1,3602,847,True,True
+2,3563,886,True,True
+3,3506,939,True,True
+4,3516,933,True,True
+5,3580,844,True,True

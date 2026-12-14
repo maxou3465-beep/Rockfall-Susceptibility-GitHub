@@ -1,0 +1,51 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
+.DS_Store
+Thumbs.db
+
+# Raw data
+data/raw/
+
+# Processed data: explicit exceptions
+data/processed/*
+!data/processed/Final_Training_Input.joblib
+!data/processed/Reconstructed_Training_Input.joblib
+!data/processed/Heremence_Reproducibility_Samples.csv
+
+# Pending confirmation of event-level redistribution
+data/processed/Optimization_Input.joblib
+data/processed/M1_M2_Validation_WithScores.csv
+
+# Large geospatial files
+*.tif
+*.tiff
+*.vrt
+*.gpkg
+*.nc
+*.zip
+
+# Trained models
+models/*
+!models/M1_Geomorphological.joblib
+!models/M2_Climate.joblib
+
+# Event-level results
+outputs/metrics/M1_Event_Level_Evaluation.csv
+outputs/metrics/M1_M2_Event_Level_Evaluation.csv
+
+# Development notebooks
+notebooks/development/
+
+# Internal documentation
+docs/Notebook_Dependencies.txt
+docs/Python_Environment.txt
+
+*.tmp
+*.part
+
+!data/processed/Maggia_Validation_Public.csv
+
+!data/processed/Optimization_Input_Public.joblib
